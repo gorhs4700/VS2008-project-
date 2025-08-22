@@ -1,0 +1,512 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="3.5" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{08E10DD8-CBC6-4C02-9150-3E5942D586E9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>InjectionMasterPro.Main</StartupObject>
+    <RootNamespace>InjectionMasterPro</RootNamespace>
+    <AssemblyName>InjectionMasterPro</AssemblyName>
+    <ProjectTypeGuids>{68B1623D-7FB9-47D8-8664-7ECEA3297D4F};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <PlatformFamilyName>WindowsCE</PlatformFamilyName>
+    <PlatformID>E2BECB1F-8C8C-41ba-B736-9BE7D946A398</PlatformID>
+    <OSVersion>5.0</OSVersion>
+    <MyType>WindowsForms</MyType>
+    <DeployDirSuffix>InjectionMasterPro</DeployDirSuffix>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <NativePlatformName>Windows CE</NativePlatformName>
+    <FormFactorID>
+    </FormFactorID>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>$(PlatformFamilyName)=TRUE</DefineConstants>
+    <DocumentationFile>InjectionMasterPro.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <FileAlignment>512</FileAlignment>
+    <GenerateSerializationAssemblies>Off</GenerateSerializationAssemblies>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>$(PlatformFamilyName)=TRUE</DefineConstants>
+    <DocumentationFile>InjectionMasterPro.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <FileAlignment>512</FileAlignment>
+    <GenerateSerializationAssemblies>Off</GenerateSerializationAssemblies>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DeviceMonitor, Version=1.0.6533.34436, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\DeviceMonitor.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsCE.Forms" />
+    <Reference Include="SmartXNCommon, Version=5.0.0.11, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\..\Program Files\HNS\Embedded SmartX Component\IEC1000_DNCF35_NEW\SmartXNCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="SmartXNFDCommon, Version=5.0.0.11, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\..\Program Files\HNS\Embedded SmartX Component\IEC1000_DNCF35_NEW\SmartXNFDCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="SmartXN_IEC1000, Version=5.0.0.11, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\..\Program Files\HNS\Embedded SmartX Component\IEC1000_DNCF35_NEW\SmartXN_IEC1000.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Data" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AreaSet_DataStructure.vb" />
+    <Compile Include="Base_SettingValue.vb" />
+    <Compile Include="DataStructure.vb" />
+    <Compile Include="Form_Class\Data_Search.Designer.vb">
+      <DependentUpon>Data_Search.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Data_Search.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\Explanation.Designer.vb">
+      <DependentUpon>Explanation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Explanation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\PassWord.Designer.vb">
+      <DependentUpon>PassWord.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\PassWord.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\PassWord2.Designer.vb">
+      <DependentUpon>PassWord2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\PassWord2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Function_Class\AreaSet_Funtion.vb" />
+    <Compile Include="Function_Class\Base\arm.vb" />
+    <Compile Include="Function_Class\Base\code_chk.vb" />
+    <Compile Include="Function_Class\Base\COMSOK.vb" />
+    <Compile Include="Function_Class\Base\COMSOK2.vb" />
+    <Compile Include="Function_Class\Base\cont_out.vb" />
+    <Compile Include="Function_Class\Base\Explanation_Funtion.vb" />
+    <Compile Include="Function_Class\Base\main_dsp.vb" />
+    <Compile Include="Function_Class\Base\mscom0.vb" />
+    <Compile Include="Function_Class\Base\S0SAV.vb" />
+    <Compile Include="Function_Class\Base\sen_adc.vb" />
+    <Compile Include="Function_Class\Base\smt_draw.vb" />
+    <Compile Include="Function_Class\Base\sun_cont.vb" />
+    <Compile Include="Function_Class\Base\SUN_TI.vb" />
+    <Compile Include="Function_Class\Base\sysini.vb" />
+    <Compile Include="Function_Class\Base\timer_chk.vb" />
+    <Compile Include="Function_Class\EtcFution\CommonFuntion.vb" />
+    <Compile Include="Function_Class\EtcFution\EtcFuntion.vb" />
+    <Compile Include="Function_Class\EtcFution\MainUpDataFuntion.vb" />
+    <Compile Include="Function_Class\EtcFution\Mix_Funtion.vb" />
+    <Compile Include="Function_Class\Funtion_InputData.vb" />
+    <Compile Include="Function_Class\Global.vb" />
+    <Compile Include="Function_Class\Global_old.vb" />
+    <Compile Include="Function_Class\Init_Setting.vb" />
+    <Compile Include="Function_Class\INI\Funtion_FileIO.vb" />
+    <Compile Include="Function_Class\INI\Funtion_ini.vb" />
+    <Compile Include="Function_Class\MoistureContentCalc.vb" />
+    <Compile Include="Function_Class\Set_Config\SenserSetting.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Alert_Event.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Alert_Reder.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Alert_Setting.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Com_Event.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Com_Reder.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Com_Setting.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Config1_Reder.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Config1_Setting.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_ConfigEvent.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Sensorcorrection_Event.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_SensorCorrection_Reder.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_SensorCorrection_Setting.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Value_Event.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Value_Reder.vb" />
+    <Compile Include="Function_Class\Set_Config\Set_Value_Setting.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex1_Event.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex1_Reder.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex1_Setting.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex2_Event.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex2_Reder.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex2_Setting.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex3_Event.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex3_Reder.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex3_Setting.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex4_Reder.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex4_Setting.vb" />
+    <Compile Include="Function_Class\Set_Control_Mix\SetComplex4_Event.vb" />
+    <Compile Include="Function_Class\Set_Control_Time\Set_Time1_Event.vb" />
+    <Compile Include="Function_Class\Set_Control_Time\Set_Time1_Reder.vb" />
+    <Compile Include="Function_Class\Set_Control_Time\Set_Time1_Setting.vb" />
+    <Compile Include="Function_Class\Set_Control_Time\Set_Time2_Event.vb" />
+    <Compile Include="Function_Class\Set_Control_Time\Set_Time2_Reder.vb" />
+    <Compile Include="Function_Class\Set_Control_Time\Set_Time2_Setting.vb" />
+    <Compile Include="Function_Class\Set_Drive\AreaSet_Event.vb" />
+    <Compile Include="Function_Class\Set_Drive\AreaSet_Reder.vb" />
+    <Compile Include="Function_Class\Set_Drive\AreaSet_Setting.vb" />
+    <Compile Include="Function_Class\Set_Drive\ControlMode_Event.vb" />
+    <Compile Include="Function_Class\Set_Drive\ControlMode_Reder.vb" />
+    <Compile Include="Function_Class\Set_Drive\ControlMode_Setting.vb" />
+    <Compile Include="Function_Class\Set_Drive\SetEtcLine_Reder.vb" />
+    <Compile Include="Function_Class\Set_Drive\SetEtcLine_Setting.vb" />
+    <Compile Include="Function_Class\Set_Drive\Set_Drive_Event.vb" />
+    <Compile Include="Function_Class\Set_Drive\Set_EtcLine_Event.vb" />
+    <Compile Include="Function_Class\TimeFormFuntion.vb" />
+    <Compile Include="Form_Class\Msg.Designer.vb">
+      <DependentUpon>Msg.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Msg.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\Set_Foilar.Designer.vb">
+      <DependentUpon>Set_Foilar.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Set_Foilar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\Main.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\Main.Designer.vb">
+      <DependentUpon>Main.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Function_Class\Wellsys\WB_Event.vb" />
+    <Compile Include="Function_Class\Wellsys\WM_A_Event.vb" />
+    <Compile Include="Function_Class\Wellsys\WM_B_Event.vb" />
+    <Compile Include="Function_Class\Wellsys\WT_Event.vb" />
+    <Compile Include="mqtt\MQTT_Funtion.vb" />
+    <Compile Include="mqtt\MQTT_Supply_Funtion.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Set_Config.Designer.vb">
+      <DependentUpon>Set_Config.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Set_Config.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\Set_Control_Mix.Designer.vb">
+      <DependentUpon>Set_Control_Mix.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Set_Control_Mix.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\Set_Control_Time.Designer.vb">
+      <DependentUpon>Set_Control_Time.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Set_Control_Time.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Class\Set_Drive.Designer.vb">
+      <DependentUpon>Set_Drive.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Class\Set_Drive.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PageEvent\PageControl.vb" />
+    <Compile Include="PageEvent\Page_Event.vb" />
+    <Compile Include="PageEvent\SetBasePageEvent.vb" />
+    <Compile Include="PageEvent\SetComPageEvent.vb" />
+    <Compile Include="PageEvent\WarringPageEvent.vb" />
+    <Compile Include="ViewerEvent.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Form_Class\Data_Search.resx">
+      <DependentUpon>Data_Search.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\Explanation.resx">
+      <DependentUpon>Explanation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\Main.resx">
+      <DependentUpon>Main.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\Msg.resx">
+      <DependentUpon>Msg.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\PassWord.resx">
+      <DependentUpon>PassWord.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\PassWord2.resx">
+      <DependentUpon>PassWord2.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\Set_Config.resx">
+      <DependentUpon>Set_Config.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\Set_Control_Mix.resx">
+      <DependentUpon>Set_Control_Mix.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\Set_Control_Time.resx">
+      <DependentUpon>Set_Control_Time.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\Set_Drive.resx">
+      <DependentUpon>Set_Drive.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Class\Set_Foilar.resx">
+      <DependentUpon>Set_Foilar.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\공급중사용불가.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\관수총량초기화.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\데이터로드실패.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\데이터로드완료.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\데이터백업실패.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\데이터백업완료.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\비밀번호입력오류.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\오늘공급횟수초기화.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\저장완료.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\초기데이터오류.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\현재설정값변경.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ECGague.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gague.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GagueR.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GagueT.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetComplex1_ET.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetControlTime_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetControlTime_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetControlTime_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetControlTime_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetValue1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetValue2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PhGague.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sun_after.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sun_before.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetComplex3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetComplex4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_agitator_off1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_agitator_on11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_agitator_on21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_agitator_on31.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_agitator_on41.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_arm2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_arm3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_arm1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetComplex1_Solar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetComplex2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SetComplex1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area9.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area10.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_Area2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_AreaSet2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_AreaSet3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_AreaSet1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SupplyGraph1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\img_SupplyGraph2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SupplyPump_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SupplyPump_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WaterPump_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WaterPump_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CyclePump_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CyclePump_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\오늘공급중지.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\오늘공급중지해제.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CompactFramework.VisualBasic.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{F184B08F-C81C-45F6-A57F-5ABD9991F28F}">
+        <HostingProcess disable="1" />
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

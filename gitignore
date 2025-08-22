@@ -1,0 +1,12 @@
+# Build 결과물
+bin/
+obj/
+Debug/
+Release/
+
+# Visual Studio 설정 파일
+*.suo
+*.user
+*.ncb
+*.sdf
+*.log

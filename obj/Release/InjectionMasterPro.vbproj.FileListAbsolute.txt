@@ -1,0 +1,384 @@
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro - 복사본\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_220901\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221007\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_221017_Test버전\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230526 웰시스\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230822 일출일몰 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230824 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_230828_1.42 배포\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240111_1.44 ph2 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_240930_1.45 유량조절 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241018_1.45 mptt\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_241104_1.46 환경모니터 기호 삭제\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.46 mtt 수정\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\bin\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\bin\Release\InjectionMasterPro.pdb
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\bin\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\bin\Release\DeviceMonitor.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\bin\Release\SmartXN_IEC1000.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\bin\Release\SmartXNCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\bin\Release\SmartXNFDCommon.dll
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\ResolveAssemblyReference.cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Data_Search.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Explanation.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Main.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Msg.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.PassWord2.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Resources.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Config.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Mix.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Control_Time.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Drive.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.Set_Foilar.resources
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.vbproj.GenerateResource.Cache
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.exe
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.xml
+C:\Users\gon\Desktop\작업중\양액기\신규 개발\22년형\InjectionMasterPro_TCK22_250225_1.47 버그수정\InjectionMasterPro\obj\Release\InjectionMasterPro.pdb
